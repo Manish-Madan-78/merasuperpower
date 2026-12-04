@@ -2,7 +2,7 @@
 title: "Ctrl + Alt + Delete: why it's time to stop comparing your child"
 date: 2026-12-04
 category: For parents
-summary: "Her son is already reading." "My daughter topped the class." Comparisons creep in everywhere, and they hurt neurodivergent children most. Here is why it's time to delete them, and what to put in their place.
+summary: 'Her son is already reading. My daughter topped the class. Comparisons creep in everywhere, and they hurt neurodivergent children most. Here is why it''s time to delete them, and what to put in their place.'
 image: /uploads/stop-comparing.jpg
 featured: false
 draft: false
